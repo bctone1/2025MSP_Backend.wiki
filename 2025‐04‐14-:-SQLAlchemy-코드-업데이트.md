@@ -1,3 +1,41 @@
+# 코드 업데이트
+
+## SQLAlchemy 코드 
+
+### 경고문
+![image](https://github.com/user-attachments/assets/a8f4bc5f-d6e2-4310-bc63-cfe0bb76f6e3)
+기존에 SQLAlchemy 코드를 활용한 CRUD 코드들은 전부 위와 같은 경고문이 출력되고 있었습니다.  
+실제 코드 실행에 문제가 되는 부분은 아니지만, 이는 SQLAlchemy 1버전에서 주로 사용되던 방식이라고 합니다.    
+현재 MSP는 신규 버전의 SQLAlchemy를 사용하기 때문에 버전에 맞는 더 안전한 방식으로 코드를 수정할 필요가 있습니다.  
+
+### 기존 코드 
+```python
+def delete_user(db : Session, email : str):
+    user = db.query(User).filter(User.email == email).first()
+
+    if user:
+        db.delete(user)
+        db.commit()
+    else:
+        raise HTTPException(status_code=404, detail="User not found")
+```
+기존 코드는 db.query문을 사용할 때 일반적인 비교 연산자를 사용합니다.  
+그러나 신규 버전의 SQLAlchemy가 해당 비교를 SQL 표현식으로 변환할 때 올바른 타입이나 표현식으로 처리되지 않기 때문에,  
+다른 방식을 사용해야 합니다.
+
+### 신규 코드
+```python
+def delete_user(db : Session, email : str):
+    user = db.query(User).filter(User.email.is_(email)).first()
+
+    if user:
+        db.delete(user)
+        db.commit()
+    else:
+        raise HTTPException(status_code=404, detail="User not found")
+```
+연산자를 사용했을 때 에러가 뜨는 코드에 대해서는 is_() 함수를 사용합니다. 
+
 # 대화 기록 관리
 
 ## 지식베이스 
