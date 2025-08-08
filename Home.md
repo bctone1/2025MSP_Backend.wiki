@@ -42,10 +42,25 @@
 * [[2025‐07‐18 : MSP 고도화 현황]]
 * [[2025‐07‐18 : 글쓰기 에이전트]]
 
+# 기슬 스택 요약
+
+| 카테고리     | 주요 기술                                          |
+| -------- | ---------------------------------------------- |
+| 웹 프레임워크  | **FastAPI**, Starlette, Uvicorn                |
+| LLM 연동   | **LangChain**, OpenAI, Anthropic, Google GenAI |
+| DB & ORM | **PostgreSQL**, SQLAlchemy, Alembic, pgvector  |
+| 벡터 검색    | Faiss, Sentence-Transformers                   |
+| 문서 처리    | pypdf, docx2txt                                |
+| 데이터 과학   | Pandas, NumPy, Scikit-learn                    |
+| 인증 보안    | JWT, bcrypt, OAuth                             |
+| 관측       | OpenTelemetry                                  |
+| 파일 처리    | aiofiles, filetype                             |
+| 기타       | CoolSMS, Hugging Face Hub 등                    |
+
+
 ---
 
 META LLM MSP 백엔드 코드의 작업 기록입니다.
-
 
 4월 이전의 작업 내용은 대부분 Supermind에 기록이 되어있습니다.
 
