@@ -56,7 +56,7 @@
 | 추적/로깅   | OpenTelemetry, coloredlogs              |
 | 외부 연동   | CoolSMS, Google API                     |
 
-> ㅇ
+
 ## 기술 설명
 ### 1. 백엔드 프레임워크
 - **FastAPI**
