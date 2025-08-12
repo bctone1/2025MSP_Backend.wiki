@@ -18,6 +18,7 @@ ALLOWED_STATUS_TRANSITIONS: Dict[AgentStatus, Set[AgentStatus]] = {
 ```
 
 - 설명
+
 |현재 상태|변경 가능 상태|의미|
 |---|---|---|
 |`active`|`{inactive}`|active → inactive 만 가능|
