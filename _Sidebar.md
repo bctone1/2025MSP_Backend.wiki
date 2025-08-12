@@ -1,38 +1,42 @@
-기능별 정리
-🔧 시스템 개선 및 기능 업데이트
-[2025‐03‐19 : DB 구조 변경](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9003%E2%80%9019-%3A-DB-%EA%B5%AC%EC%A1%B0-%EB%B3%80%EA%B2%BD)
-[2025‐04‐07 : 비밀번호 암호화](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9007-%3A-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%95%94%ED%98%B8%ED%99%94)
-[2025‐04‐10 : API 사용량 추정](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9010-%3A-API-%EC%82%AC%EC%9A%A9%EB%9F%89-%EC%B6%94%EC%A0%95)
-[2025‐04‐10 : 백엔드 문제점](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9010-%3A-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%AC%B8%EC%A0%9C%EC%A0%90)
-[2025‐04‐11 : 채팅 기능 개선](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9011-%3A-%EC%B1%84%ED%8C%85-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0)
-[2025‐04‐14 : SQLAlchemy 코드 업데이트](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9014-%3A-SQLAlchemy-%EC%BD%94%EB%93%9C-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
-[2025‐04‐15 : API 키 관리](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9015-%3A-API-%ED%82%A4-%EA%B4%80%EB%A6%AC)
-[2025‐04‐16 : SMS 연동](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9016-%3A-SMS-%EC%97%B0%EB%8F%99)
-[2025‐04‐16 : 전화번호 인증](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9016-%3A-%EC%A0%84%ED%99%94%EB%B2%88%ED%98%B8-%EC%9D%B8%EC%A6%9D)
-[2025‐04‐17 : LLM 응답속도 개선](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9017-%3A-LLM-%EC%9D%91%EB%8B%B5%EC%86%8D%EB%8F%84-%EA%B0%9C%EC%84%A0)
-[2025‐04‐17 : 충돌 방지](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9017-%3A-%EC%B6%A9%EB%8F%8C-%EB%B0%A9%EC%A7%80)
-[2025‐04‐18 : 파일 처리](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9018-%3A-%ED%8C%8C%EC%9D%BC-%EC%B2%98%EB%A6%AC)
-[2025‐04‐21 : Provider 활성화](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9021-%3A-Provider-%ED%99%9C%EC%84%B1%ED%99%94)
-🖥️ 개발 도구 및 연동
-[2025‐04‐23 : VS Code 프로그램 MCP 연동](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9023-%3A-VS-Code-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-MCP-%EC%97%B0%EB%8F%99)
-[2025‐04‐24 : Unity 세팅](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9024-%3A-Unity-%EC%84%B8%ED%8C%85)
-🔑 API 및 모델 관련
-[2025‐04‐28 : API 키 관련](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9028-%3A-API-%ED%82%A4-%EA%B4%80%EB%A0%A8)
-[2025‐04‐29 : 기본 키 제공](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9004%E2%80%9029-%3A-%EA%B8%B0%EB%B3%B8-%ED%82%A4-%EC%A0%9C%EA%B3%B5)
-[2025‐05‐02 : 모델 리스트 표기](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9005%E2%80%9002-%3A-%EB%AA%A8%EB%8D%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%ED%91%9C%EA%B8%B0)
-[2025‐05‐07 : API 키 마스크](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9005%E2%80%9007-%3A-API-%ED%82%A4-%EB%A7%88%EC%8A%A4%ED%81%AC)
-[2025‐05‐30 : Claude 4 추가](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9005%E2%80%9030-%3A-Claude-4-%EC%B6%94%EA%B0%80)
-🎨 사용자 기능 개선
-[2025‐05‐21 : 이미지 생성](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9005%E2%80%9021-%3A-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%83%9D%EC%84%B1)
-[2025‐05‐22 : 관리자 페이지 에러 수정](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9005%E2%80%9022-%3A-%EA%B4%80%EB%A6%AC%EC%9E%90-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%97%90%EB%9F%AC-%EC%88%98%EC%A0%95)
-[2025‐05‐26 : 사용자 화면 문제 개선](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9005%E2%80%9026-%3A-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%99%94%EB%A9%B4-%EB%AC%B8%EC%A0%9C-%EA%B0%9C%EC%84%A0)
-[2025‐05‐27 : 채팅창 기능 개선](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9005%E2%80%9027-%3A-%EC%B1%84%ED%8C%85%EC%B0%BD-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0)
-[2025‐05‐28 : 파일 관련](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9005%E2%80%9028-%3A-%ED%8C%8C%EC%9D%BC-%EA%B4%80%EB%A0%A8)
-[2025‐05‐29 : 요청 케이스 분리](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9005%E2%80%9029-%3A-%EC%9A%94%EC%B2%AD-%EC%BC%80%EC%9D%B4%EC%8A%A4-%EB%B6%84%EB%A6%AC)
-🧠 에이전트 관련 개발
-[2025‐07‐07 : 사용자 질문의 유형 분류](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9007%E2%80%9007-%3A-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A7%88%EB%AC%B8%EC%9D%98-%EC%9C%A0%ED%98%95-%EB%B6%84%EB%A5%98)
-[2025‐07‐09 : 백엔드 코드 정리 - 1](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9007%E2%80%9009-%3A-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%A0%95%EB%A6%AC---1)
-[2025‐07‐10 : 리서치 에이전트](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9007%E2%80%9010-%3A-%EB%A6%AC%EC%84%9C%EC%B9%98-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8)
-[2025‐07‐14 : 코딩 에이전트](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9007%E2%80%9014-%3A-%EC%BD%94%EB%94%A9-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8)
-[2025‐07‐18 : MSP 고도화 현황](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9007%E2%80%9018-%3A-MSP-%EA%B3%A0%EB%8F%84%ED%99%94-%ED%98%84%ED%99%A9)
-[2025‐07‐18 : 글쓰기 에이전트](https://github.com/bctone1/2025MSP_Backend/wiki/2025%E2%80%9007%E2%80%9018-%3A-%EA%B8%80%EC%93%B0%EA%B8%B0-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8)
+# 기능별 정리
+## 🔧 시스템 개선 및 기능 업데이트
+* [[2025‐03‐19 : DB 구조 변경]]
+* [[2025‐04‐07 : 비밀번호 암호화]]
+* [[2025‐04‐10 : API 사용량 추정]]
+* [[2025‐04‐10 : 백엔드 문제점]]
+* [[2025‐04‐11 : 채팅 기능 개선]]
+* [[2025‐04‐14 : SQLAlchemy 코드 업데이트]]
+* [[2025‐04‐15 : API 키 관리]]
+* [[2025‐04‐16 : SMS 연동]]
+* [[2025‐04‐16 : 전화번호 인증]]
+* [[2025‐04‐17 : LLM 응답속도 개선]]
+* [[2025‐04‐17 : 충돌 방지]]
+* [[2025‐04‐18 : 파일 처리]]
+* [[2025‐04‐21 : Provider 활성화]]
+
+## 🖥️ 개발 도구 및 연동
+* [[2025‐04‐23 : VS Code 프로그램 MCP 연동]]
+* [[2025‐04‐24 : Unity 세팅]]
+
+## 🔑 API 및 모델 관련
+* [[2025‐04‐28 : API 키 관련]]
+* [[2025‐04‐29 : 기본 키 제공]]
+* [[2025‐05‐02 : 모델 리스트 표기]]
+* [[2025‐05‐07 : API 키 마스크]]
+* [[2025‐05‐30 : Claude 4 추가]]
+
+## 🎨 사용자 기능 개선
+* [[2025‐05‐21 : 이미지 생성]]
+* [[2025‐05‐22 : 관리자 페이지 에러 수정]]
+* [[2025‐05‐26 : 사용자 화면 문제 개선]]
+* [[2025‐05‐27 : 채팅창 기능 개선]]
+* [[2025‐05‐28 : 파일 관련]]
+* [[2025‐05‐29 : 요청 케이스 분리]]
+
+## 🧠 에이전트 관련 개발
+* [[2025‐07‐07 : 사용자 질문의 유형 분류]]
+* [[2025‐07‐09 : 백엔드 코드 정리 - 1]]
+* [[2025‐07‐10 : 리서치 에이전트]]
+* [[2025‐07‐14 : 코딩 에이전트]]
+* [[2025‐07‐18 : MSP 고도화 현황]]
+* [[2025‐07‐18 : 글쓰기 에이전트]]
