@@ -7,7 +7,17 @@
   - type 체크 용이
 
 
+### 상태 변화(활성 ↔ 비활성) `agent.py`
 
+```python
+ALLOWED_STATUS_TRANSITIONS: Dict[AgentStatus, Set[AgentStatus]] = {
+    AgentStatus.active:   {AgentStatus.inactive},
+    AgentStatus.inactive: {AgentStatus.active},
+}
+
+```
+
+- 설명
 |현재 상태|변경 가능 상태|의미|
 |---|---|---|
 |`active`|`{inactive}`|active → inactive 만 가능|
