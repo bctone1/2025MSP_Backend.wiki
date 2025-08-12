@@ -8,14 +8,7 @@
 
 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-현재 상태 | 변경 가능 상태 | 의미
--- | -- | --
-active | {inactive} | active → inactive 만 가능
-inactive | {active} | inactive → active 만 가능
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+|현재 상태|변경 가능 상태|의미|
+|---|---|---|
+|`active`|`{inactive}`|active → inactive 만 가능|
+|`inactive`|`{active}`|inactive → active 만 가능|
