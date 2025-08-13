@@ -28,6 +28,7 @@ ALLOWED_STATUS_TRANSITIONS: Dict[AgentStatus, Set[AgentStatus]] = {
 |`inactive`|`{active}`|inactive → active 만 가능|
 
 
+### 기타
 - 작업하다 보니 인스턴스 이름 숙지 정리가 필요
 - library : `pydantic==2.10.4` 버전 이상 사용중인데 V1과 혼용하지 않도록 주의 필요
 - 논리 설계 즉, ERD를 다시 그려서 고도화 작업의 밑그림 setting 필요
