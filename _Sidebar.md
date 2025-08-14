@@ -1,6 +1,7 @@
 
 # To-Do
 - [ ] curd/llm.py line:280 id값==4 autoincrement 참조 하게 돼있음
+
   모델명 1: gpt | 2: anthropic | 3: google  고정에서 참조 필요
 
 
