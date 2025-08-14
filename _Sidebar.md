@@ -1,9 +1,4 @@
 
-# To-Do
-- [ ] curd/llm.py line:280 id값==4 autoincrement 참조 하게 돼있음
-
-  모델명 1: gpt | 2: anthropic | 3: google  고정에서 참조 필요
-
 
 # 기능별 정리
 ## 🔧 시스템 개선 및 기능 업데이트
@@ -47,3 +42,11 @@
 * [[2025‐07‐14 : 코딩 에이전트]]
 * [[2025‐07‐18 : MSP 고도화 현황]]
 * [[2025‐07‐18 : 글쓰기 에이전트]]
+
+
+
+# To-Do
+- [ ] curd/llm.py line:280 id값==4 autoincrement 참조 하게 돼있음
+
+  모델명 1: gpt | 2: anthropic | 3: google  고정에서 참조 필요
+
