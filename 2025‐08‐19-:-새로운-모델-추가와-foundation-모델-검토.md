@@ -19,3 +19,10 @@
 ㄴ api 키와 함께  불러 올때 model에 endpoint id 값을 넣어 줘야 한다
 
 ㄴ test는 성공
+
+### 연결
+
+<img width="630" height="227" alt="image" src="https://github.com/user-attachments/assets/d708f4ab-27b4-4aab-9cd2-aa8c9b565fca" />
+
+
+
