@@ -37,15 +37,21 @@ GOOGLE_MODELS = [
 
 <img width="631" height="643" alt="image" src="https://github.com/user-attachments/assets/004cf30a-8c8c-4b86-8890-8b26f4bda2ed" />
 
-- Exaone을 우선 serverless 가 아닌 Dedicated 형식으로 작동하는 모습이다
+ㄴ Exaone을 우선 serverless 가 아닌 Dedicated 형식으로 작동하는 모습이다
 
 
 <img width="823" height="725" alt="image" src="https://github.com/user-attachments/assets/be498693-7ff9-4f88-8e22-ae7d97d7a997" />
 
-- 그리고 Exaone 모델을 local에 구축하고 "에이전트 판단" 모델로 쓰면 좋다
+ㄴ 그리고 Exaone 모델을 local에 구축하고 "에이전트 판단" 모델로 쓰면 좋다
+
 <img width="1063" height="117" alt="image" src="https://github.com/user-attachments/assets/0069da15-7f02-4474-ae42-bbc8b3859648" />
 
-- local 에서 작동중인 ollama를 python으로 끌어다 추후에 경량화된 에이전트 판단하는 모델로 써도 좋을듯 하다
+ㄴ local 에서 작동중인 ollama를 python으로 끌어다 추후에 경량화된 에이전트 판단하는 모델로 써도 좋을듯 하다
+
+
+<img width="967" height="588" alt="image" src="https://github.com/user-attachments/assets/ddaa62c7-30f7-4451-bfd1-dc04e76970b1" />
+
+ㄴ 마지막으로 MSP 구현 창에서 모델을 번걸아면서 작동
 
 
 ### FRIENDLI AI 에서 제공하는 serverless 공급자와 목록
