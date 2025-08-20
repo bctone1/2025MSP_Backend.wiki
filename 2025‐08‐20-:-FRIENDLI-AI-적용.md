@@ -2,12 +2,9 @@
 
 ### 대표 Google Gemini(제미나이) 모델
 각 버전은 크기(모델 파라미터 수), 성능, 용도에 따라 구분
-- Gemini Nano : Nano는 모바일 등 경량 환경, 
-    
+- Gemini Nano : Nano는 모바일 등 경량 환경,    
 - Gemini Pro : Pro는 범용
-    
 - Gemini Ultra : Ultra는 최고사양(가장 고성능) 모델
-
 
 ### 모델명 예시
 실제 API 또는 구글 서비스에서 사용되는 모델명 또는 ID 예시
@@ -92,3 +89,88 @@ completion = client.chat.completions.create(
 print(completion.choices[0].message.content)
 ```
 - 위의 코드 내용 처럼 **공급자/모델명** 만 변수로 받아서 넣으면 바로 사용 가능 하다
+
+
+
+## 공급자별 정리
+### 🟣 LGAI-EXAONE
+
+|모델명|가격|
+|---|---|
+|EXAONE-4.0.1-32B|$0.6 Input + $1 Output / 1M tokens|
+
+---
+
+### 🔴 K-intelligence
+
+|모델명|가격|
+|---|---|
+|Midm-2.0-Base-Instruct|Free (until Sep 4th)|
+|Midm-2.0-Mini-Instruct|Free (until Sep 4th)|
+
+---
+
+### 🔵 meta-llama
+
+|모델명|가격|
+|---|---|
+|Llama-3.1-8B-Instruct|$0.1 / 1M tokens|
+|Llama-3.3-70B-Instruct|$0.6 / 1M tokens|
+|Llama-4-Scout-17B-16E-Instruct|$0.002 / second|
+|Llama-4-Maverick-17B-128E-Instruct|$0.004 / second|
+
+---
+
+### 🟠 mistralai
+
+|모델명|가격|
+|---|---|
+|Magistral-Small-2506|$0.002 / second|
+|Devstral-Small-2505|$0.002 / second|
+|Mistral-Small-3.1-24B-Instruct-2503|$0.002 / second|
+
+---
+
+### 🟡 skt
+
+|모델명|가격|
+|---|---|
+|A.X-3.1|$0.002 / second|
+|A.X-4.0|$0.002 / second|
+
+---
+
+### 🟣 Qwen
+
+|모델명|가격|
+|---|---|
+|Qwen3-235B-A22B-Thinking-2507|$0.004 / second|
+|Qwen3-235B-A22B-Instruct-2507|$0.004 / second|
+|Qwen3-32B|$0.002 / second|
+|Qwen3-30B-A3B|$0.002 / second|
+
+---
+
+### 🟢 google
+
+|모델명|가격|
+|---|---|
+|gemma-3-27b-it|$0.002 / second|
+
+---
+
+### ⚫ deepseek-ai
+
+|모델명|가격|
+|---|---|
+|DeepSeek-R1-0528|$0.004 / second|
+
+---
+
+### 🟢 naver-hyperclovax
+
+|모델명|가격|
+|---|---|
+|HyperCLOVAX-SEED-Think-14B|$0.002 / second|
+
+
