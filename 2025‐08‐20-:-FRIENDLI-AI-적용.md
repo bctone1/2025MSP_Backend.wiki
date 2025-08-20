@@ -99,7 +99,6 @@ print(completion.choices[0].message.content)
 |---|---|
 |EXAONE-4.0.1-32B|$0.6 Input + $1 Output / 1M tokens|
 
----
 
 ### 🔴 K-intelligence
 
@@ -108,7 +107,6 @@ print(completion.choices[0].message.content)
 |Midm-2.0-Base-Instruct|Free (until Sep 4th)|
 |Midm-2.0-Mini-Instruct|Free (until Sep 4th)|
 
----
 
 ### 🔵 meta-llama
 
@@ -119,7 +117,6 @@ print(completion.choices[0].message.content)
 |Llama-4-Scout-17B-16E-Instruct|$0.002 / second|
 |Llama-4-Maverick-17B-128E-Instruct|$0.004 / second|
 
----
 
 ### 🟠 mistralai
 
@@ -129,7 +126,6 @@ print(completion.choices[0].message.content)
 |Devstral-Small-2505|$0.002 / second|
 |Mistral-Small-3.1-24B-Instruct-2503|$0.002 / second|
 
----
 
 ### 🟡 skt
 
@@ -138,7 +134,6 @@ print(completion.choices[0].message.content)
 |A.X-3.1|$0.002 / second|
 |A.X-4.0|$0.002 / second|
 
----
 
 ### 🟣 Qwen
 
@@ -149,7 +144,6 @@ print(completion.choices[0].message.content)
 |Qwen3-32B|$0.002 / second|
 |Qwen3-30B-A3B|$0.002 / second|
 
----
 
 ### 🟢 google
 
@@ -157,7 +151,6 @@ print(completion.choices[0].message.content)
 |---|---|
 |gemma-3-27b-it|$0.002 / second|
 
----
 
 ### ⚫ deepseek-ai
 
@@ -165,7 +158,6 @@ print(completion.choices[0].message.content)
 |---|---|
 |DeepSeek-R1-0528|$0.004 / second|
 
----
 
 ### 🟢 naver-hyperclovax
 
