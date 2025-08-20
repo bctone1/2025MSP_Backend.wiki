@@ -80,7 +80,9 @@ client = OpenAI(
 )
 
 completion = client.chat.completions.create(
-    model= **"{공급자}/{모델명Endpoint_name}"** ,
+
+    model= "{공급자}/{모델명Endpoint_name}",
+
     messages=[
         {"role": "system", "content": "You are a helpful assistant."},
         {"role": "user", "content": "Tell me a funny joke."},
