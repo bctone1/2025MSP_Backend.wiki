@@ -71,5 +71,9 @@ PostgreSQL 벡터 연산(<=>)을 활용하여 가장 관련성이 높은 top_k�
 API키 사용불가
 
 
+# 비고
+
+## RAG포함 답변 프롬프트 (get_answer_with_knowledge)
+<img width="1117" height="636" alt="image" src="https://github.com/user-attachments/assets/20975a75-a9ab-4328-9a76-0413da447b3f" />
 
 
