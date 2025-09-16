@@ -36,6 +36,10 @@
 
 <img width="926" height="1214" alt="image" src="https://github.com/user-attachments/assets/3a409d64-5685-495c-808f-4fc783946195" />
 
+<img width="711" height="884" alt="image" src="https://github.com/user-attachments/assets/a28b88ff-d169-41c0-8f67-2ae1589c2126" />
+
+
+
 각 공급사별로 chain_model을 구성하고 선택된 지식베이스의 ids 값이 있다면 
 선택된 지식베이스의 청크 벡터들과 유사도를 계산합니다.
 PostgreSQL 벡터 연산(<=>)을 활용하여 가장 관련성이 높은 top_k개의 텍스트를 가져옵니다.
