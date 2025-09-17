@@ -13,7 +13,104 @@
 
 # 파일 임베딩 과정 
 
-파일 임베딩 과정은 인식님께서 작성했음으로 비워두겠습니다.
+### 임베딩 호출 흐름 요약
+- 클라이언트 요청 → MSP_KNOWLEDGE 엔드포인트 → text_to_vector() → get_embeddings() → OpenAIEmbeddings(embed_query) 순으로 임베딩이 수행
+- API 키·모델 정보는 환경 설정(`core/config.py`)에서 주입
+
+## 임베딩 처리 흐름
+### 1. 문서 업로드 시 임베딩
+- 업로드된 PDF를 PyMuPDF로 로드한 뒤 청크 단위로 나누고(`RecursiveCharacterTextSplitter`),  각 청크 텍스트를 `text_to_vector`로 임베딩
+	
+- 임베딩 벡터와 원문을 `create_knowledge_chunks`를 통해 DB에 저장하여 검색 기반 마련
+```python
+# crud/msp_knowledge.py
+
+def create_knowledge_chunks(db: Session, knowledge_id: int, chunks: Sequence[dict]):
+    """주어진 텍스트 청크와 벡터를 KnowledgeChunk 테이블에 저장"""
+    for chunk in chunks:
+        db.add(
+            MSP_KnowledgeChunk(
+                knowledge_id=knowledge_id,
+                chunk_index=chunk["index"],
+                chunk_text=chunk["text"],
+                vector_memory=chunk["vector"],
+            )
+        )
+    db.commit()
+```
+
+### 2. 질문 처리 시 임베딩
+```python
+# endpoint/_msp_knowledge.py
+
+# 질문을 임베딩 뒤 DB에 저장된 벡터와 비교해 관련 내용을 추출하고 LLM에 전달해 답변을 생성하는 방식
+@knowledge_router.post("/invoke")
+async def invoke_knowledge(req:InvokeRequest , db: Session = Depends(get_db)):
+    ... 생략 ...
+
+    # 1) 질문 문장을 임베딩 벡터로 변환
+    question_vec = text_to_vector(question)
+
+    # 2) DB저장 문서 청크 중 유사도가 높은 순으로 조회후 LLM에 전달
+    chunks = (
+        db.query(MSP_KnowledgeChunk)
+        .join(MSP_Knowledge, MSP_KnowledgeChunk.knowledge_id == MSP_Knowledge.id)
+        .filter(MSP_Knowledge.user_id == user_id)
+        .order_by(MSP_KnowledgeChunk.vector_memory.cosine_distance(question_vec))
+        .limit(5)
+        .all()
+    )
+    context = "\n".join(chunk.chunk_text for chunk in chunks)
+
+    # 3) LLM 호출
+    if provider == "openai":
+        llm = ChatOpenAI(model_name=model, api_key=config.OPENAI_API, temperature=0.1)
+    else:
+        raise HTTPException(status_code=400, detail="지원하지 않는 AI 입니다.")
+
+    prompt = f"다음 정보를 참고하여 질문에 답변해 주세요:\n{context}\n\n질문: {question}"
+    answer = llm.predict(prompt)
+
+    return {
+        "status": True,
+        "response": answer,
+        "history": []
+    }
+```
+
+- `InvokeRequest` 형식의 요청을 받아 질문을 임베딩(`question_vec`)한 후, DB에 저장된 벡터들과 코사인 유사도로 비교하여 상위 문서들을 LLM에 전달하고 답변을 생성
+
+## 임베딩 유틸리티
+### 텍스트 벡터화
+```python
+# langchain_service/embedding/get_vector.py
+
+def text_to_vector(text):
+    embeddings = get_embeddings()
+    try:
+        vector = embeddings.embed_query(text)
+        vector = np.array(vector)
+        return vector
+    except Exception as e:
+        print(f"Error during embedding: {e}")
+        return None
+
+```
+- `text_to_vector`는 `get_embeddings()`로 초기화한 OpenAI 임베딩 모델을 이용해, 텍스트를 NumPy 벡터로 변환
+- `text_to_vector()`는 `langchain_service.embedding.get_vector` 모듈에서 정의되어 있으며, 내부적으로 아래 설명해둔 `get_embeddings()`를 통해 OpenAI 임베딩 모델을 호출
+
+
+- 임베딩 객체 생성
+```python
+# angchain_service/embedding/setup.py
+
+def get_embeddings():
+    return OpenAIEmbeddings(
+        api_key = config.EMBEDDING_API,
+        model=config.EMBEDDING_MODEL
+    )
+```
+ㄴ core/config.py 에 EMBEDDING_API 키 값 정의 해 둠.
 
 # 세션별 참고데이터 관계 정리
 
