@@ -100,7 +100,7 @@ def text_to_vector(text):
 - `text_to_vector()`는 `langchain_service.embedding.get_vector` 모듈에서 정의되어 있으며, 내부적으로 아래 설명해둔 `get_embeddings()`를 통해 OpenAI 임베딩 모델을 호출
 
 
-- 임베딩 객체 생성
+### 임베딩 객체 생성
 ```python
 # angchain_service/embedding/setup.py
 
